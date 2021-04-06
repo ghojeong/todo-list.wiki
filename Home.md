@@ -1,1 +1,2 @@
-Welcome to the todo-list wiki!
+환영해요!
+우리 예쁜 위키를 만들어가봐요.
